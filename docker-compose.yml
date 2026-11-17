@@ -1,0 +1,9 @@
+services:
+  wetty:
+    image: 
+wettyoss/wetty
+:
+sha-1161894
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
