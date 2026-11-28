@@ -1,0 +1,13 @@
+{
+  "name": "WeTTY",
+  "source": "https://butlerx.github.io/wetty/#/",
+  "docker_image": "wettyoss/wetty:sha-1161894",
+  "version": "sha-1161894",
+  "repository": "https://github.com/waskevin/tnas-app-wetty",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "WeTTY container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
