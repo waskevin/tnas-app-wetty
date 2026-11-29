@@ -4,3 +4,8 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      ALLOWEDORIGINS: ${ALLOWEDORIGINS:-http://localhost:10049}
+      SSHHOST: ${SSHHOST:-host.docker.internal}
+      SSHPORT: ${SSHPORT:-22}
+    ports:
+      - "10049:3000"

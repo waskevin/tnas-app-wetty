@@ -22,10 +22,10 @@ WeTTY 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name wetty --restart unless-stopped -e TZ=Asia/Shanghai wettyoss/wetty:sha-1161894
+docker compose up -d
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 WeTTY 使用容器端口 3000，并要求配置 `ALLOWEDORIGINS`；本 TOS 包映射宿主机 10049，并通过 `SSHHOST`、`SSHPORT` 指定终端目标。WeTTY 会话为临时运行状态，不产生需持久化的应用数据目录。
 
 ## 配置与数据
 
